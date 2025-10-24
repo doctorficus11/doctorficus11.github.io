@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Dishes - Healthy Food Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dish.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="logo">Healthy<span>Food</span></div>
+    <nav>
+      <a href="interior.html">Interior</a>
+      <a href="dish.html">Dishes</a>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#menu">Menu</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="dishes-section">
+  <h1>Our Signature Dishes</h1>
+  <p class="dishes-intro">Discover our carefully crafted menu featuring fresh, organic ingredients and innovative recipes.</p>
+
+  <div class="dishes-filter">
+    <button class="filter-btn active" data-filter="all">All Dishes</button>
+    <button class="filter-btn" data-filter="salad">Salads</button>
+    <button class="filter-btn" data-filter="bowl">Bowls</button>
+    <button class="filter-btn" data-filter="drink">Drinks</button>
+  </div>
+
+  <div class="dishes-grid">
+    <div class="dish-card" data-category="salad">
+      <div class="dish-image">
+        <img src="img/Salad.jpg" alt="Green Salad">
+      </div>
+      <div class="dish-info">
+        <h3>Green Salad</h3>
+        <p>Fresh organic greens with seasonal vegetables</p>
+        <span class="price">$7</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="dish-card" data-category="bowl">
+      <div class="dish-image">
+        <img src="img/Healthy Bowl.jpg" alt="Healthy Bowl">
+      </div>
+      <div class="dish-info">
+        <h3>Healthy Bowl</h3>
+        <p>Quinoa, avocado, roasted vegetables</p>
+        <span class="price">$10</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="dish-card" data-category="drink">
+      <div class="dish-image">
+        <img src="img/Smoothie.jpg" alt="Fruit Smoothie">
+      </div>
+      <div class="dish-info">
+        <h3>Fruit Smoothie</h3>
+        <p>Mixed berries and banana blend</p>
+        <span class="price">$5</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="cart-notification">
+    <span class="cart-message"></span>
+  </div>
+
+  <div class="key-instructions">
+    <h3>Zdes mozhno:</h3>
+    <p>Pokushat vhusno</p>
+  </div>
+</section>
+
+<script src="js/dish.js"></script>
+</body>
+</html>
